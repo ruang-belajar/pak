@@ -92,11 +92,7 @@ Argumentasi rasional dapat memberikan dukungan, tetapi tidak menghasilkan penget
 
 Salah satu prinsip penting adalah bahwa Allah tidak dapat dipahami secara sempurna, tetapi dapat dikenal secara nyata.
 
-Prinsip ini disebut:
-
-> God is incomprehensible but knowable.
-
-Artinya, manusia dapat mengetahui kebenaran tentang Allah, tetapi tidak dapat menguasai seluruh keberadaan Allah melalui pemikirannya.
+Allah menyatakan diri-Nya supaya manusia bisa mengenal Dia. Manusia berusaha menggambarkan apa yang ia mengerti tentang Allah. Tapi, dalam usahanya juga ia menyadari bahwa bahkan kata-kata pun tidak bisa menjelaskan Allah secara utuh.
 
 ### A. Allah tidak terbatas, manusia terbatas
 

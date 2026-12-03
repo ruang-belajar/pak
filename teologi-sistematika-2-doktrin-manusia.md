@@ -64,13 +64,13 @@ Hal ini mengandung beberapa makna teologis:
 - Laki-laki dan perempuan sama-sama memiliki martabat sebagai gambar Allah.
 - Keduanya memiliki tanggung jawab terhadap Allah.
 - Keduanya dipanggil untuk menjalankan mandat Allah di dalam dunia.
-- ‼️ Relasi manusia merupakan bagian dari rancangan penciptaan Allah.
+- Relasi manusia merupakan bagian dari rancangan penciptaan Allah.
 
 ### c. 🔵 Tujuan penciptaan manusia
 
 Manusia diciptakan bukan hanya untuk memenuhi kebutuhan biologis atau menjalani kehidupan duniawi.
 
-‼️ Tujuan penciptaan manusia berkaitan dengan:
+Tujuan penciptaan manusia berkaitan dengan:
 - Memuliakan Allah.
 - Hidup dalam persekutuan dengan Allah.
 - Melaksanakan kehendak Allah.
@@ -79,7 +79,7 @@ Manusia diciptakan bukan hanya untuk memenuhi kebutuhan biologis atau menjalani 
 
 Dasar Alkitab: Kejadian 1:28; Yesaya 43:7; Kolose 1:16.
 
-‼️ Manusia adalah ciptaan Allah yang memiliki martabat, tujuan, dan tanggung jawab. Identitas manusia tidak dapat dipisahkan dari hubungannya dengan Allah.
+Manusia adalah ciptaan Allah yang memiliki martabat, tujuan, dan tanggung jawab. Identitas manusia tidak dapat dipisahkan dari hubungannya dengan Allah.
 
 ---
 ## 2. Natur Manusia
