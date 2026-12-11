@@ -17,15 +17,15 @@ Kristologi berasal dari dua kata Yunani:
 
 Secara teologis, Kristologi adalah studi mengenai pribadi dan karya Yesus Kristus sebagai pusat iman Kristen.
 
-Kristologi menjawab beberapa pertanyaan mendasar:
+🔵 Kristologi menjawab beberapa pertanyaan mendasar:
 - Siapakah Yesus Kristus?
 - Apakah Yesus benar-benar Allah?
 - Apakah Yesus benar-benar manusia?
 - Bagaimana hubungan natur keilahian dan kemanusiaan-Nya?
 - Mengapa inkarnasi diperlukan?
 - Apa tujuan kematian dan kebangkitan Kristus?
-    
 
+---
 ### 1.2 Pentingnya Kristologi dalam Teologi Kristen
 
 Kristologi memiliki kedudukan sentral dalam iman Kristen karena keselamatan manusia berkaitan langsung dengan pribadi dan karya Kristus.
@@ -43,6 +43,7 @@ Beberapa dasar Alkitab:
 
 Berkhof menempatkan Kristologi sebagai pembahasan mengenai pribadi dan karya Kristus dalam rangkaian teologi sistematika.
 
+---
 ### 1.3 Hubungan Kristologi dengan Doktrin Lain
 
 Kristologi memiliki hubungan erat dengan beberapa doktrin teologi lainnya:
@@ -52,15 +53,18 @@ Kristologi memiliki hubungan erat dengan beberapa doktrin teologi lainnya:
 - **Doktrin Keselamatan (Soteriologi):** berkaitan dengan karya penebusan Kristus.
 - **Doktrin Akhir Zaman (Eskatologi):** berkaitan dengan kedatangan Kristus kembali dan penggenapan kerajaan Allah.
 
+---
+---
 ## BAB 2. Perkembangan Historis Doktrin Kristologi
 
 Salah satu pembahasan penting dalam teologi Berkhof adalah perkembangan doktrin Kristus dalam sejarah gereja.
 
 Perkembangan ini terjadi karena gereja berusaha memahami dan mempertahankan ajaran Alkitab mengenai identitas Yesus Kristus.
 
+---
 ### 2.1 Kristologi pada Masa Gereja Mula-Mula
 
-Pada masa gereja mula-mula, muncul berbagai pertanyaan mengenai hubungan Yesus dengan Allah Bapa.
+🔵 Pada masa gereja mula-mula, muncul berbagai pertanyaan mengenai hubungan Yesus dengan Allah Bapa.
 
 Beberapa pandangan yang berkembang:
 
@@ -83,20 +87,24 @@ Beberapa pandangan yang berkembang:
 - Dikembangkan oleh Apollinaris dari Laodikia.
 - Mengajarkan bahwa Kristus memiliki tubuh manusia dan jiwa manusia, tetapi Logos menggantikan fungsi rasional jiwa manusia.
 - Dengan demikian, kemanusiaan Kristus tidak dipahami sebagai kemanusiaan yang utuh.
-    
+
+> 🧑‍🏫 Pengertian yang salah tentang Yesus sudah ada sejak dulu dan sampai sekarang pun masih ada. Dengan mengenal sejarah perkembangan Kristologi, kita juga belajar mengenal berbagai ajaran yang salah tentang Yesus.
+
+---
 ### 2.2 Konsili-Konsili Kristologis
 ![](files/nicea-1.png)
 
-|Konsili|Tahun|Pokok keputusan|
-|---|---|---|
-|Nicea|325|Menegaskan keilahian Anak dan kesetaraan hakikat-Nya dengan Bapa.|
-|Konstantinopel|381|Meneguhkan pengakuan iman Nicea dan menolak Apolinarianisme.|
-|Efesus|431|Menolak Nestorianisme dan menegaskan kesatuan pribadi Kristus.|
-|Kalsedon|451|Merumuskan doktrin dua natur Kristus dalam satu pribadi.|
+| Konsili        | Tahun | Pokok keputusan                                                   |
+| -------------- | ----- | ----------------------------------------------------------------- |
+| Nicea          | 325   | Menegaskan keilahian Anak dan kesetaraan hakikat-Nya dengan Bapa. |
+| Konstantinopel | 381   | Meneguhkan pengakuan iman Nicea dan menolak Apolinarianisme.      |
+| Efesus         | 431   | Menolak Nestorianisme dan menegaskan kesatuan pribadi Kristus.    |
+| Kalsedon       | 451   | Merumuskan doktrin dua natur Kristus dalam satu pribadi.          |
 
+---
 ### 2.3 Konsili Kalsedon dan Rumusan Kristologi Ortodoks
 
-Konsili Kalsedon tahun 451 menghasilkan rumusan penting yang menjadi landasan Kristologi ortodoks dalam tradisi gereja arus utama.
+🔵Konsili Kalsedon tahun 451 menghasilkan rumusan penting yang menjadi landasan Kristologi ortodoks dalam tradisi gereja arus utama.
 
 Kristus diakui sebagai:
 - Satu pribadi.
@@ -112,11 +120,13 @@ Rumusan ini sering disebut sebagai _Hypostatic Union_ atau kesatuan hipostatis.
 
 **Penting:** Konsili Kalsedon tidak mengajarkan bahwa Kristus adalah dua pribadi, melainkan satu pribadi dengan dua natur.
 
-## **BAB 3. Nama dan Gelar Yesus Kristus**
+---
+---
+## BAB 3. Nama dan Gelar Yesus Kristus
 
 Dalam pembahasan Berkhof, nama dan gelar Kristus memiliki signifikansi teologis karena menunjukkan identitas, kedudukan, dan misi-Nya.
 
-### **3.1 Nama Yesus**
+### 3.1 Nama Yesus
 
 Nama Yesus berasal dari bahasa Ibrani _Yeshua_ atau _Yehoshua_, yang memiliki makna "TUHAN adalah keselamatan" atau "TUHAN menyelamatkan".
 
@@ -125,7 +135,7 @@ Nama Yesus berasal dari bahasa Ibrani _Yeshua_ atau _Yehoshua_, yang memiliki ma
 Nama Yesus menunjukkan misi utama-Nya sebagai Juruselamat.
 
 ---
-### 3.2 Gelar Kristus
+### 3.2 🔵 Gelar Kristus
 
 Kristus berasal dari bahasa Yunani _Christos_, yang berarti Yang Diurapi.
 
@@ -161,7 +171,7 @@ Berkhof mempertahankan bahwa Kristus memiliki natur ilahi yang sama dengan Bapa.
 Kristus bukan makhluk ciptaan, melainkan Pribadi kedua dalam Tritunggal yang memiliki keilahian sepenuhnya.
 
 ---
-### 4.2 Bukti Keilahian Kristus dalam Alkitab
+### 4.2 🔵Bukti Keilahian Kristus dalam Alkitab
 
 **A. Pernyataan eksplisit Alkitab**
 - Yohanes 1:1 – Firman adalah Allah.
@@ -189,7 +199,7 @@ Kristus bukan makhluk ciptaan, melainkan Pribadi kedua dalam Tritunggal yang mem
 ---
 ### 4.3 Kesimpulan
 
-Keilahian Kristus merupakan fondasi utama iman Kristen. Apabila Kristus bukan Allah sejati, maka identitas dan karya keselamatan-Nya tidak dapat dipahami sebagaimana kesaksian Alkitab.
+‼️ Keilahian Kristus merupakan fondasi utama iman Kristen. Apabila Kristus bukan Allah sejati, maka identitas dan karya keselamatan-Nya tidak dapat dipahami sebagaimana kesaksian Alkitab.
 
 ---
 ---
@@ -203,10 +213,10 @@ Inkarnasi berarti tindakan Firman Allah menjadi manusia tanpa kehilangan natur i
 
 > "Firman itu telah menjadi manusia, dan diam di antara kita." [Yohanes 1:14]
 
-Menurut Berkhof, kemanusiaan Kristus bukan penampilan semata, tetapi merupakan kemanusiaan yang nyata dan utuh.
+Kemanusiaan Kristus bukan penampilan semata, tetapi merupakan kemanusiaan yang nyata dan utuh.
 
 ---
-### 5.2 Bukti Kemanusiaan Kristus
+### 5.2 🔵 Bukti Kemanusiaan Kristus
 
 **A. Kristus memiliki tubuh manusia**
 - Dilahirkan dari seorang perempuan (Galatia 4:4).
@@ -239,9 +249,9 @@ Referensi Alkitab:
 - 2 Korintus 5:21.
 - 1 Yohanes 3:5.
 
-Berkhof menekankan bahwa Kristus memiliki natur manusia yang sejati, tetapi tidak memiliki kerusakan moral akibat dosa.
+Kristus memiliki natur manusia yang sejati, tetapi tidak memiliki kerusakan moral akibat dosa.
 
-**Pertanyaan teologis:** Mengapa Kristus harus menjadi manusia?
+🎓 **Pertanyaan teologis:** Mengapa Kristus harus menjadi manusia?
 
 Jawabannya berkaitan dengan karya keselamatan:
 1. Untuk mewakili manusia.
@@ -263,9 +273,7 @@ Doktrin dua natur Kristus mengajarkan bahwa Yesus Kristus memiliki dua natur yan
 - Natur ilahi (_divine nature_).
 - Natur manusia (_human nature_).
 
-Kedua natur tersebut bersatu dalam satu pribadi Kristus.
-
-Doktrin ini disebut _Hypostatic Union_.
+Kedua natur tersebut bersatu dalam satu pribadi Kristus. Doktrin ini disebut _Hypostatic Union_.
 
 ---
 ### 6.2 Karakteristik Kesatuan Dua Natur
@@ -317,7 +325,7 @@ Berkhof menjelaskan bahwa Kristus menjalankan tiga jabatan utama dalam karya kes
 Konsep ini dikenal sebagai _The Threefold Office of Christ_.
 
 ---
-### 7.1 Kristus sebagai Nabi (Prophet)
+### 7.1 🔵 Kristus sebagai Nabi (Prophet)
 
 Kristus sebagai Nabi berarti Ia menyatakan kehendak dan kebenaran Allah kepada manusia.
 
@@ -335,8 +343,10 @@ Referensi Alkitab:
 
 Kristus bukan hanya menyampaikan firman Allah, tetapi Ia sendiri adalah Firman Allah.
 
+> 🧑‍🏫 Kita tidak masalah dengan menyebutkan Yesus sebagai nabi, yang menjadi masalah adalah ketika menyebutkan "Yesus itu hanya seorang nabi"
+
 ---
-### 7.2 Kristus sebagai Imam (Priest)
+### 7.2 🔵 Kristus sebagai Imam (Priest)
 
 Kristus sebagai Imam berarti Ia bertindak sebagai pengantara antara Allah dan manusia.
 
@@ -362,7 +372,7 @@ Perbedaan penting antara imam dalam Perjanjian Lama dan Kristus:
 | Pelayanan imam berlangsung terbatas | Kristus adalah Imam Besar yang kekal          |
 
 ---
-### 7.3 Kristus sebagai Raja (King)
+### 7.3 🔵 Kristus sebagai Raja (King)
 
 Kristus sebagai Raja berarti Ia memiliki otoritas dan pemerintahan atas seluruh ciptaan.
 
@@ -396,7 +406,7 @@ Menurut Berkhof, keadaan Kristus dapat dibagi menjadi dua bagian besar:
 2. Keadaan pemuliaan (_State of Exaltation_).
     
 ---
-### 8.1 Keadaan Penghinaan (State of Humiliation)
+### 8.1 🔵 Keadaan Penghinaan (State of Humiliation)
 
 Keadaan penghinaan menunjukkan kerendahan Kristus ketika Ia mengambil rupa manusia dan menjalankan misi penebusan.
 
@@ -425,7 +435,7 @@ Lima tahapan keadaan penghinaan Kristus:
 - Dalam penafsirannya, frasa tersebut terutama berkaitan dengan penderitaan Kristus yang mencapai puncaknya dalam kematian, bukan keharusan bahwa Kristus pergi ke tempat hukuman orang mati untuk mengalami penderitaan tambahan.
 
 ---
-### 8.2 Keadaan Pemuliaan (State of Exaltation)
+### 8.2 🔵 Keadaan Pemuliaan (State of Exaltation)
 
 Keadaan pemuliaan menunjukkan peninggian Kristus setelah menyelesaikan keadaan penghinaan-Nya.
 
@@ -492,7 +502,7 @@ Beberapa dasar Alkitab:
 Dalam kerangka teologi Berkhof, penebusan harus dipahami dalam hubungan dengan keadilan, kekudusan, kasih, dan anugerah Allah.
 
 ---
-### 9.3 Berbagai Teori Penebusan
+### 9.3 🔵 Berbagai Teori Penebusan
 
 Dalam sejarah teologi Kristen terdapat beberapa pendekatan untuk menjelaskan makna kematian Kristus.
 
@@ -546,7 +556,7 @@ Berkhof menjelaskan beberapa unsur penting dalam karya penebusan:
 </p>
 
 ---
-### 10.1 Doktrin Kebangkitan Kristus
+### 10.1 🔵 Doktrin Kebangkitan Kristus
 
 Kebangkitan Kristus merupakan peristiwa historis dan fundamental dalam iman Kristen.
 
@@ -560,7 +570,7 @@ Makna teologis kebangkitan:
 5. Menegaskan keberhasilan karya penebusan Kristus.
 
 ---
-### 10.2 Doktrin Kenaikan Kristus
+### 10.2 🔵 Doktrin Kenaikan Kristus
 
 Kenaikan Kristus merupakan peristiwa ketika Yesus secara nyata naik ke surga setelah kebangkitan-Nya.
 
