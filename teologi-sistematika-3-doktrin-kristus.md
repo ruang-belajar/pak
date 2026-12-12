@@ -62,9 +62,9 @@ Salah satu pembahasan penting dalam teologi Berkhof adalah perkembangan doktrin 
 Perkembangan ini terjadi karena gereja berusaha memahami dan mempertahankan ajaran Alkitab mengenai identitas Yesus Kristus.
 
 ---
-### 2.1 Kristologi pada Masa Gereja Mula-Mula
+### 2.1 🔵 Kristologi pada Masa Gereja Mula-Mula
 
-🔵 Pada masa gereja mula-mula, muncul berbagai pertanyaan mengenai hubungan Yesus dengan Allah Bapa.
+Pada masa gereja mula-mula, muncul berbagai pertanyaan mengenai hubungan Yesus dengan Allah Bapa.
 
 Beberapa pandangan yang berkembang:
 
@@ -80,7 +80,7 @@ Beberapa pandangan yang berkembang:
 
 **3. Arianisme**
 - Dikembangkan oleh Arius.
-- Mengajarkan bahwa Anak bukan Allah yang kekal dan sehakikat dengan Bapa.
+- Mengajarkan bahwa Anak bukan Allah yang kekal dan tidak sehakikat dengan Bapa.
 - Menganggap Anak sebagai makhluk ciptaan yang paling tinggi.
 
 **4. Apolinarianisme**
@@ -205,7 +205,7 @@ Kristus bukan makhluk ciptaan, melainkan Pribadi kedua dalam Tritunggal yang mem
 ---
 ## BAB 5. Kemanusiaan Yesus Kristus (The Humanity of Christ)
 
-### 5.1 Pengertian Kemanusiaan Kristus
+### 5.1 🔵 Pengertian Kemanusiaan Kristus
 
 Selain sepenuhnya Allah, Yesus Kristus juga sepenuhnya manusia.
 
@@ -267,7 +267,7 @@ Jawabannya berkaitan dengan karya keselamatan:
 
 ---
 
-### 6.1 Pengertian Kesatuan Dua Natur
+### 6.1 🔵 Pengertian Kesatuan Dua Natur
 
 Doktrin dua natur Kristus mengajarkan bahwa Yesus Kristus memiliki dua natur yang berbeda, yaitu:
 - Natur ilahi (_divine nature_).
@@ -276,7 +276,7 @@ Doktrin dua natur Kristus mengajarkan bahwa Yesus Kristus memiliki dua natur yan
 Kedua natur tersebut bersatu dalam satu pribadi Kristus. Doktrin ini disebut _Hypostatic Union_.
 
 ---
-### 6.2 Karakteristik Kesatuan Dua Natur
+### 6.2 🔵 Karakteristik Kesatuan Dua Natur
 
 Berdasarkan rumusan Kalsedon, kedua natur Kristus memiliki karakteristik berikut:
 
@@ -301,7 +301,7 @@ Berkhof membahas berbagai pandangan yang menyimpang dari pengakuan Kristologi or
 | Eutikhianisme   | Dua natur melebur menjadi satu natur                        | Menghilangkan pembedaan kedua natur |
 
 ---
-### 6.4 Pentingnya Doktrin Dua Natur
+### 6.4 🔵 Pentingnya Doktrin Dua Natur
 
 Mengapa Kristus harus memiliki dua natur?
 - Sebagai Allah, Kristus memiliki kuasa dan kemampuan untuk melaksanakan keselamatan.
