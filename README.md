@@ -6,7 +6,7 @@
 2. [Alkitab dan hermeneutika dasar](02-alkitab-dan-hermeneutika.md)
 3. [Allah dan Tritunggal](teologi-sistematika-1-doktrin-allah.md)
 4. [Penciptaan, manusia, dan dosa](04-penciptaan-manusia-dosa.md)
-5. Pribadi dan karya Yesus Kristus
+5. [Pribadi dan karya Yesus Kristus](05-pribadi-karya-kristus.md)
 6. Keselamatan dan anugerah
 7. Roh Kudus dan pertumbuhan iman
 8. Gereja dan kehidupan bersama

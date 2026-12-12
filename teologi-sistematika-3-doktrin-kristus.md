@@ -502,7 +502,7 @@ Beberapa dasar Alkitab:
 Dalam kerangka teologi Berkhof, penebusan harus dipahami dalam hubungan dengan keadilan, kekudusan, kasih, dan anugerah Allah.
 
 ---
-### 9.3 🔵 Berbagai Teori Penebusan
+### 9.3 Berbagai Teori Penebusan
 
 Dalam sejarah teologi Kristen terdapat beberapa pendekatan untuk menjelaskan makna kematian Kristus.
 
