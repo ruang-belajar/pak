@@ -8,7 +8,7 @@
 4. [Penciptaan, manusia, dan dosa](04-penciptaan-manusia-dosa.md)
 5. [Pribadi dan karya Yesus Kristus](05-pribadi-karya-kristus.md)
 6. Keselamatan dan anugerah
-7. Roh Kudus dan pertumbuhan iman
+7. [Roh Kudus dan pertumbuhan iman](07-roh-kudus-dan-pertumbuhan-iman.md)
 8. Gereja dan kehidupan bersama
 9. Sejarah kekristenan
 10. Iman, sains, teknologi, dan AI
