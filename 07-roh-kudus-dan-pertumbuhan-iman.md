@@ -1,2 +1,2 @@
 
-1. [Doktrin Roh Kudus, Louis Berkhof](roh-kudus-loius-berkhof.md)
+1. [Doktrin Roh Kudus, Louis Berkhof](roh-kudus-louis-berkhof.md)

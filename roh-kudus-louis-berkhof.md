@@ -25,7 +25,6 @@ Dengan demikian, terdapat hubungan yang erat antara ketiga pribadi Allah Tritung
 - 1 Korintus 12:4–6
 
 ---
-
 ## 2. Pribadi dan Keilahian Roh Kudus
 
 ### 2.1. Roh Kudus adalah Pribadi
@@ -83,7 +82,6 @@ Roh Kudus disebut bersama Bapa dan Anak dalam formula baptisan (Matius 28:19).
 Roh Kudus sepenuhnya Allah, memiliki hakikat ilahi yang sama dengan Bapa dan Anak, tetapi merupakan pribadi yang berbeda.
 
 ---
-
 ## 3. Hubungan Roh Kudus dengan Allah Tritunggal
 
 Dalam doktrin Tritunggal, Roh Kudus merupakan pribadi ketiga dalam Allah Tritunggal.
@@ -103,7 +101,6 @@ Roh Kudus bekerja untuk memuliakan Kristus dan menerapkan karya penebusan-Nya, b
 **Ayat pendukung:** Yohanes 16:13–14.
 
 ---
-
 # 4. Karya Roh Kudus dalam Kehidupan Manusia
 
 Bagian ini merupakan pembahasan penting dalam pemikiran Berkhof.
@@ -233,7 +230,6 @@ Iman yang menyelamatkan bukan sekadar mengetahui dan menyetujui ajaran Kristen, 
 **Ayat pendukung:** Efesus 2:8–9; Roma 10:9–10.
 
 ---
-
 # 6. Karya Roh Kudus dalam Pengudusan (Sanctification)
 
 Pengudusan merupakan proses ketika orang percaya semakin diperbarui dan dibentuk menjadi serupa dengan Kristus.
@@ -273,7 +269,6 @@ Kedua konsep ini sangat penting untuk dipahami.
 **Ayat pendukung:** Roma 6:19–22; 1 Tesalonika 4:3.
 
 ---
-
 # 7. Roh Kudus dan Ketekunan Orang Kudus (Perseverance of the Saints)
 
 Dalam teologi Reformed, ketekunan orang kudus merupakan doktrin yang menjelaskan bahwa orang percaya sejati akan dipelihara oleh kuasa dan anugerah Allah sampai akhir.
@@ -338,7 +333,6 @@ Ayat: Kisah Para Rasul 13:2–4.
 Roh Kudus bekerja dalam kehidupan gereja untuk mempertahankan iman, kesetiaan terhadap firman Allah, dan pertumbuhan rohani jemaat.
 
 ---
-
 # 9. Roh Kudus dan Sarana Anugerah (Means of Grace)
 
 Dalam pembahasan mengenai sarana anugerah, Berkhof menjelaskan hubungan antara pekerjaan Roh Kudus dengan firman Allah dan sakramen.
@@ -369,8 +363,7 @@ Roh Kudus bekerja melalui penggunaan sakramen untuk meneguhkan iman orang percay
 Namun, sakramen bukan tindakan yang secara otomatis menghasilkan keselamatan. Penerimaan manfaat rohaninya berkaitan dengan pekerjaan Roh Kudus dan iman.
 
 ---
-
-# 10. Kesimpulan Umum Doktrin Roh Kudus Menurut Louis Berkhof
+# 10. Kesimpulan
 
 Berdasarkan pembahasan di atas, terdapat beberapa kesimpulan utama mengenai doktrin Roh Kudus dalam teologi Louis Berkhof.
 
@@ -395,10 +388,10 @@ Pokok utama pemikiran Berkhof mengenai Roh Kudus dapat dirumuskan sebagai beriku
 **Roh Kudus adalah Allah yang bekerja secara aktif untuk menyelesaikan dan menerapkan karya keselamatan Kristus dalam kehidupan orang percaya. Melalui pekerjaan-Nya, manusia dilahirkan kembali, menerima iman, dibenarkan, dikuduskan, dan dipelihara sampai akhir.**
 
 ---
-
-# 11. Pertanyaan Diskusi untuk Mahasiswa
-
+# 🎓 Diskusi & Tugas
 Untuk memperdalam pemahaman mahasiswa mengenai doktrin Roh Kudus, berikut beberapa pertanyaan diskusi:
+
+## Pertanyaan Pemahaman Konsep
 
 1. Mengapa Roh Kudus harus dipahami sebagai pribadi Allah dan bukan sekadar kekuatan atau energi ilahi?
 2. Apa perbedaan pekerjaan umum dan pekerjaan khusus Roh Kudus?
@@ -408,10 +401,26 @@ Untuk memperdalam pemahaman mahasiswa mengenai doktrin Roh Kudus, berikut bebera
 6. Bagaimana Roh Kudus bekerja dalam proses pertumbuhan iman orang percaya?
 7. Apa hubungan antara Roh Kudus, firman Allah, dan pertumbuhan rohani?
 8. Bagaimana peran Roh Kudus dalam membangun kesatuan dan pelayanan gereja?
+9. Jelaskan pengertian _Perseverance of the Saints_.
+
+## B. Pertanyaan Analisis
+
+1. Mengapa manusia tidak dapat mengalami pertumbuhan iman hanya melalui usaha dan kekuatannya sendiri?
+2. Bagaimana hubungan antara regenerasi, iman, dan pengudusan?
+3. Mengapa buah Roh dapat digunakan sebagai salah satu indikator pertumbuhan karakter Kristen?
+4. Bagaimana Roh Kudus bekerja ketika seseorang menghadapi godaan dosa?
+5. Apakah seseorang yang rajin mengikuti kegiatan gereja dapat dikatakan memiliki iman yang bertumbuh? Jelaskan secara teologis.
+
+## C. Pertanyaan Refleksi
+
+1. Bagaimana Anda memahami peran Roh Kudus dalam kehidupan iman pribadi?
+2. Apa saja perubahan karakter yang seharusnya terlihat dalam kehidupan orang percaya?
+3. Mengapa terkadang seseorang mengetahui firman Tuhan tetapi sulit menerapkannya?
+4. Bagaimana cara membangun kehidupan yang semakin dipimpin oleh Roh Kudus?
 
 ---
 
-## 12. Referensi Literatur
+# 📚 Referensi Literatur
 
 Untuk pengembangan materi perkuliahan, berikut referensi utama:
 
